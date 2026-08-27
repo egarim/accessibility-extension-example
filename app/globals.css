@@ -1,0 +1,275 @@
+@import "tailwindcss";
+@import "devextreme/dist/css/dx.light.css";
+
+:root {
+  --background: #f7f4ee;
+  --foreground: #191816;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.control-panel {
+  border: 1px solid #d8d2c7;
+  border-radius: 8px;
+  background: #fffdf8;
+  padding: 18px;
+  box-shadow: 0 1px 0 rgba(25, 24, 22, 0.04);
+}
+
+.toolbar-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.toolbar-row h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.toolbar-row p {
+  margin: 5px 0 0;
+  color: #6b6259;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.metric {
+  min-width: 124px;
+  border: 1px solid #cfc6b8;
+  border-radius: 8px;
+  background: #fffaf0;
+  padding: 12px;
+}
+
+.metric span {
+  color: #0f766e;
+}
+
+.metric small {
+  display: block;
+  margin-top: 8px;
+  color: #756c62;
+}
+
+.metric strong {
+  display: block;
+  font-size: 20px;
+  color: #1d1b18;
+}
+
+.filters-row,
+.editor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+label span,
+.invoice-summary span,
+.goal-box span {
+  display: block;
+  margin-bottom: 7px;
+  color: #655d54;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.invoice-summary {
+  border: 1px solid #d8d2c7;
+  border-radius: 8px;
+  padding: 12px;
+  background: #f9f4e9;
+}
+
+.invoice-summary strong,
+.goal-box strong {
+  display: block;
+  font-size: 18px;
+}
+
+.invoice-summary p {
+  margin: 5px 0 0;
+  color: #6b6259;
+  font-size: 13px;
+}
+
+.icon-button,
+.text-button {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #1c665d;
+  border-radius: 8px;
+  background: #0f766e;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.icon-button {
+  width: 38px;
+  padding: 0;
+}
+
+.text-button {
+  padding: 0 14px;
+}
+
+.text-button.secondary {
+  align-self: end;
+  border-color: #bbb2a5;
+  background: #efe7d8;
+  color: #24211d;
+}
+
+.goal-box {
+  border: 1px solid #d8d2c7;
+  border-radius: 8px;
+  background: #f9f4e9;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.code-window {
+  overflow: auto;
+  max-height: 300px;
+  border: 1px solid #d8d2c7;
+  border-radius: 8px;
+  background: #161714;
+  color: #e9f6e5;
+  padding: 13px;
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.code-window.tall {
+  max-height: 520px;
+}
+
+.tab-body {
+  min-height: 92px;
+  padding: 18px;
+  color: #332f29;
+}
+
+.tab-body p {
+  margin: 6px 0 0;
+  color: #6b6259;
+}
+
+.trace-list {
+  display: grid;
+  gap: 10px;
+}
+
+.trace-row {
+  display: grid;
+  grid-template-columns: 1fr 140px 90px;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid #ddd5c9;
+  border-radius: 8px;
+  padding: 12px;
+  background: #fffaf0;
+}
+
+.trace-row strong {
+  display: block;
+  margin-top: 5px;
+}
+
+.trace-row p {
+  margin: 4px 0 0;
+  color: #6b6259;
+  font-size: 13px;
+}
+
+.trace-row code {
+  border-radius: 7px;
+  background: #ece4d6;
+  padding: 7px;
+  color: #3d352c;
+  text-align: center;
+}
+
+.verdict {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.verdict.accepted {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.verdict.corrected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.empty-state {
+  border: 1px dashed #c8bdaa;
+  border-radius: 8px;
+  padding: 18px;
+  color: #6b6259;
+  text-align: center;
+}
+
+.dx-widget {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.agent-filter-input {
+  width: 100%;
+  min-height: 28px;
+  border: 1px solid #c8bdaa;
+  border-radius: 6px;
+  padding: 4px 8px;
+  background: #fffdf8;
+  color: #191816;
+}
+
+@media (max-width: 820px) {
+  .filters-row,
+  .editor-grid,
+  .trace-row {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
